@@ -14,4 +14,4 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 ----
 
 ### Documentación
-- [Arquitectura](ar)
+- [Arquitectura](Documento-de-arquitectura)

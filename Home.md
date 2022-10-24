@@ -16,6 +16,6 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 ### Documentación
 - [Arquitectura](Documento-de-arquitectura)
 
-### Entrega1
+### Entrega 1
 - [Sustentación](Documento-de-arquitectura)
 

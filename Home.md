@@ -1,1 +1,14 @@
-Welcome to the cloud-convertion-tool wiki!
+## Ingeniería de Software para Aplicaciones Móviles
+
+Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
+
+### Integrantes
+
+|Nombre  |Correo   | Github user
+|---|---|---|
+|Oscar Uriel Tobar Rios   | o.tobar@uniandes.edu.co  | oscartobarrios |
+|Hawer Forero   | h.foreror@uniandes.edu.co   | hawerforerouniandes |
+|Edward Sandoval Hernandez | e.sandovalg@uniandes.edu.co  | e.sandovalh|
+|Jael Alexander Rivera Oviedo | ja.riverao1@uniandes.edu.co  | ja-rivera94 |	
+
+----

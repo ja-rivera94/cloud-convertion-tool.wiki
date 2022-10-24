@@ -1,0 +1,326 @@
+{
+	"info": {
+		"_postman_id": "366d1d45-b99f-4928-9a8e-6bdc78bd37f4",
+		"name": "api-rest",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "1968395"
+	},
+	"item": [
+		{
+			"name": "api/status",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/status",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"status"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/auth/signup",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"carlos\",\n    \"password1\": \"123\",\n    \"password2\": \"123\",\n    \"email\": \"carlos@gmail.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/auth/signup",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"auth",
+						"signup"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/auth/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"carlos\",\n    \"password\": \"123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/tasks",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY2NjU2NjAxMCwianRpIjoiY2ZkMDEyYjctYmE3NS00ZTAzLTgyM2YtOTMxNzg5MjU5YzEwIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjY2NTY2MDEwLCJleHAiOjE2NjY1NjY5MTB9.KYetTSas_5cwQpzS8ygc9u87A7oqm0tiky1rJdoOMKk",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "fileName",
+							"type": "file",
+							"src": "/Users/hawerforero/Documents/MISO/II/Proyectos/Cloud/cloud-convertion-tool/audios-test/file_example_MP3_5MG.mp3"
+						},
+						{
+							"key": "newFormat",
+							"value": "ogg",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/tasks",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/tasks/",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY2NjU1Nzg0NSwianRpIjoiMWQ0NTAzYmItZDYyNS00NDczLWEyY2ItMzcyZDdkMDQyM2EyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjY2NTU3ODQ1LCJleHAiOjE2NjY1NTg3NDV9.qLlMwyb1nRRol-OioHChzcU2kpmp1Z4bco2v50FwTqI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/tasks/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"tasks",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/tasks/1",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY2NjU1Nzg0NSwianRpIjoiMWQ0NTAzYmItZDYyNS00NDczLWEyY2ItMzcyZDdkMDQyM2EyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjY2NTU3ODQ1LCJleHAiOjE2NjY1NTg3NDV9.qLlMwyb1nRRol-OioHChzcU2kpmp1Z4bco2v50FwTqI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/tasks/13",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"tasks",
+						"13"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/tasks/1",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY2NjU2NjgzOCwianRpIjoiZjQ2MmUxNjktZDZhMC00ZGQyLWJjOTItMWNhODg2ZDczY2Y5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjY2NTY2ODM4LCJleHAiOjE2NjY1Njc3Mzh9.OgRRazYWaZ5mHK6MPBSvPsX8VxinKQ33JZwRIyA5RMQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"newFormat\": \"aac\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/tasks/13",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"tasks",
+						"13"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/files/7c4526b8-0c1a-4b0a-aaf6-a39b150e7378-sample4.wma",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY2NjU1Nzg0NSwianRpIjoiMWQ0NTAzYmItZDYyNS00NDczLWEyY2ItMzcyZDdkMDQyM2EyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjY2NTU3ODQ1LCJleHAiOjE2NjY1NTg3NDV9.qLlMwyb1nRRol-OioHChzcU2kpmp1Z4bco2v50FwTqI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/files/5bf0618e-e92d-4da1-abeb-783f587f25c8-file_example_MP3_5MG.mp3.aac",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"files",
+						"5bf0618e-e92d-4da1-abeb-783f587f25c8-file_example_MP3_5MG.mp3.aac"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "api/tasks/1",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTY2NjU1Nzg0NSwianRpIjoiMWQ0NTAzYmItZDYyNS00NDczLWEyY2ItMzcyZDdkMDQyM2EyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MiwibmJmIjoxNjY2NTU3ODQ1LCJleHAiOjE2NjY1NTg3NDV9.qLlMwyb1nRRol-OioHChzcU2kpmp1Z4bco2v50FwTqI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/api/tasks/10",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"tasks",
+						"10"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

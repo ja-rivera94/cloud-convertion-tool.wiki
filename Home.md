@@ -17,5 +17,5 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 - [Arquitectura](Documento-de-arquitectura)
 ### Entrega 1
 - [Sustentación](Documento-de-arquitectura)
-- [Escenario y Pruebas de Estrés API REST](Documento-de-arquitectura)
+- [Escenarios y Pruebas de Estrés API REST](Documento-de-arquitectura)
 

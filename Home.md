@@ -20,6 +20,6 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 - [Escenarios y Pruebas de Estrés API REST](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EbpHM7aWYdZGjbOaXIX1oI8BcGWt56281wSHUvJimwk_Qg?e=9jTgZT)
 
 ### Entrega 2
-- [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/h_foreror_uniandes_edu_co/ESyRtmhXPtNFhy0hjvsmlS8BAbe7WDmSl_J-YgCgswTMKQ?e=GNFY7g)
+- [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/h_foreror_uniandes_edu_co/EYdTZr9_kApLmr2et7xqq3IByJM6a2kTDnGs8RldZHVaxA?e=Wds0PR)
 - [Escenarios y Pruebas de Estrés API REST](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EQRJJfMH-GlHtECOKaA3UdYB-t51MmHWt_50qRzQ2NgADw?e=9eJZZC)
 

@@ -26,7 +26,4 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 
 ### Entrega 3
 - [Arquitectura escalabilidad en la capa web](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/ETWLZv8M_CxFmjgExrUrQ10Bl-HzTbf34jTlTRQfz1LgTg?e=O6aGFR)
-- [Sustentación]()
-- [Escenarios y Pruebas de Estrés API REST]()
-
 

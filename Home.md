@@ -14,7 +14,7 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 ----
 
 ### Documentación
-- [Arquitectura](Documento-de-arquitectura)
+- [Arquitectura inicial](Documento-de-arquitectura)
 ### Entrega 1
 - [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/h_foreror_uniandes_edu_co/ESyRtmhXPtNFhy0hjvsmlS8BAbe7WDmSl_J-YgCgswTMKQ?e=GNFY7g)
 - [Escenarios y Pruebas de Estrés API REST](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EbpHM7aWYdZGjbOaXIX1oI8BcGWt56281wSHUvJimwk_Qg?e=9jTgZT)

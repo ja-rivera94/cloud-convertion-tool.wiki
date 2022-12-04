@@ -35,6 +35,6 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 - [Escenarios, Pruebas de Estrés, Análisis y Conclusiones](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EcvViUlf1xBLlpp5uSjZ-zgBHsguSEnqg3YMfuCpQXVhRQ?e=HaxTMT)
 
 ### Entrega 5
-- [Arquitectura escalabilidad en el backend](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EXZgm2rewt1PhG9iJM161DwBXs9AKdrIekIgZb0sLxqE_w?e=TFDqng)
+- [Arquitectura despliegue en PAAS](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EXZgm2rewt1PhG9iJM161DwBXs9AKdrIekIgZb0sLxqE_w?e=TFDqng)
 - [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/h_foreror_uniandes_edu_co/EYU3CHZqGftEpprTUYJubpEB9aGTvWtUcvBBMm4cTDLoag?e=j51KpS)
 - [Escenarios, Pruebas de Estrés, Análisis y Conclusiones](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EcvViUlf1xBLlpp5uSjZ-zgBHsguSEnqg3YMfuCpQXVhRQ?e=HaxTMT)

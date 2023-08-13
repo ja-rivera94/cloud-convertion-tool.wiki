@@ -8,7 +8,7 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 |---|---|---|
 |Oscar Uriel Tobar Rios   | o.tobar@uniandes.edu.co  | oscartobarrios |
 |Hawer Forero   | h.foreror@uniandes.edu.co   | hawerforerouniandes |
-|Edward Sandoval Hernandez | e.sandovalg@uniandes.edu.co  | e.sandovalh|
+|Jose Garay | @uniandes.edu.co  | e.sandovalh|
 |Jael Alexander Rivera Oviedo | ja.riverao1@uniandes.edu.co  | ja-rivera94 |	
 
 ----
